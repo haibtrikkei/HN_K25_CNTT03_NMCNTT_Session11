@@ -1,0 +1,11 @@
+Mỗi bạn tạo 1 file trình chiếu gồm các nội dung sau:
+1. Giới thiệu bản thân, mong ước của bản thân.
+2. Giới thiệu về phong cảnh quê hương mình
+
+Thiết kế tối thiểu 5 slides
+có thể thêm hiệu ứng để trình bày đẹp hơn.
+
+
+chatpt -> Sinh ra nội dung các slides
+kimi   -> Sinh ra slides
+remove.bg -> Xoá ảnh nền
